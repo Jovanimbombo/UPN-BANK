@@ -99,13 +99,18 @@ class ServiceAuthentification:
         """Retourne la liste complete de tous les utilisateurs enregistres."""
         lignes = self.__bdd.executer_selection(
             """
-            SELECT u.id_utilisateur, u.nom_utilisateur, u.nom_complet, u.email, u.actif, r.nom_role AS role, u.date_creation
+            SELECT u.id_utilisateur, u.nom_utilisateur, u.nom_complet, u.email, u.actif, 
+                   r.nom_role, r.nom_role AS role
             FROM utilisateurs u
             JOIN roles r ON u.id_role = r.id_role
             ORDER BY u.id_utilisateur
             """
         )
         return [dict(ligne) for ligne in lignes]
+
+    def lister_utilisateurs(self) -> list:
+        """Alias de compatibilite."""
+        return self.lister_tous_les_utilisateurs()
 
     @staticmethod
     def verifier_autorisation(utilisateur: Utilisateur, roles_autorises: list):
