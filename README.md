@@ -1,7 +1,7 @@
-# 🏦 UPN Bank — Système de Gestion Bancaire (MySQL)
+# 🏦 UPN Bank — Système de Gestion Bancaire 
 
 Projet de fin de semestre en Programmation Orientée Objet (Python) — Interface Streamlit,
-persistance **MySQL / MariaDB distante**.
+persistance **PostgreSQL distante**.
 
 ## Sommaire
 
@@ -21,7 +21,7 @@ persistance **MySQL / MariaDB distante**.
 UPN Bank est une application de gestion bancaire complète développée en Python, illustrant les
 concepts avancés de la Programmation Orientée Objet (encapsulation, héritage, polymorphisme,
 design patterns), la sécurité (hachage bcrypt, contrôle d'accès par rôle, requêtes paramétrées),
-la persistance (base de données **MySQL/MariaDB relationnelle distante**) et une interface
+la persistance (base de données **Postgre relationnelle distante**) et une interface
 utilisateur moderne avec Streamlit.
 
 ## Architecture
