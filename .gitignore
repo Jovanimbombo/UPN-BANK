@@ -1,0 +1,23 @@
+# Environnement virtuel
+venv/
+env/
+
+# Identifiants de connexion BDD (NE JAMAIS COMMITTER - contient de vrais mots de passe)
+config.py
+
+# Logs
+logs/
+*.log
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+
+# Secrets Streamlit Cloud
+.streamlit/secrets.toml
+.env
