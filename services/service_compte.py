@@ -126,6 +126,11 @@ class ServiceCompte:
         """Convertit une ligne SQL en objet polymorphe via la FabriqueComptes."""
         type_compte = ligne["type_compte"]
         parametres = {}
+
+        # Transmission de la devise depuis la base de donnees
+        if "devise" in ligne and ligne["devise"]:
+            parametres["devise"] = ligne["devise"]
+
         if type_compte == "COURANT":
             parametres["decouvert_autorise"] = ligne["decouvert_autorise"] or 0.0
         elif type_compte == "EPARGNE":
@@ -140,8 +145,4 @@ class ServiceCompte:
             ligne["id_client"], ligne["solde"], **parametres
         )
         compte.statut = ligne["statut"]
-        # La devise reelle vient de la base (colonne 'devise'), pas de la
-        # valeur par defaut du constructeur : sans cela, un changement de
-        # devise en base ne serait jamais reflete cote objet/interface.
-        compte.devise = ligne["devise"]
         return compte
