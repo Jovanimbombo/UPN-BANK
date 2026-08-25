@@ -46,13 +46,7 @@ def afficher_page_connexion():
                 except UtilisateurInactifException:
                     st.error("Ce compte utilisateur a ete desactive. Contactez un administrateur.")
 
-        with st.expander("ℹ️ Comptes de demonstration"):
-            st.code(
-                "Administrateur : admin / Admin@123\n"
-                "Agent          : agent1 / Agent@123\n"
-                "Client         : client1 / Client@123",
-                language="text",
-            )
+       
 
 
 def deconnecter():
