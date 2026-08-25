@@ -45,6 +45,15 @@ def afficher_page_connexion():
                     st.error("Nom d'utilisateur ou mot de passe incorrect.")
                 except UtilisateurInactifException:
                     st.error("Ce compte utilisateur a ete desactive. Contactez un administrateur.")
+        with st.expander("🤴🏾Concepteur de L'App"):
+            st.code(
+                "👨🏾‍💻NDAMA JOSEPH\n"
+                "👨🏾‍💻YOGOLELO AUGUSTIN\n"
+                "👨🏾‍💻MUKA REMERDI\n"
+                "👨🏾‍💻KABALU SHEKINAH\n"
+                "👨🏾‍💻MBOMBO JOVANI\n",
+                language="text",
+            )
 
 
 def deconnecter():
