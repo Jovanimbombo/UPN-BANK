@@ -19,7 +19,7 @@ from exceptions.exceptions_bancaires import ExceptionBancaireBase
 def afficher_espace_agent():
     """Point d'entree de l'espace Agent."""
     utilisateur = st.session_state["utilisateur_connecte"]
-    st.title("👔 Espace Agent")
+    st.title("👨🏾‍💻 Espace Agent")
     st.caption(f"Connecte en tant que {utilisateur.nom_complet} (Agent)")
 
     onglets = st.tabs(["➕ Nouveau client", "🏦 Ouvrir un compte", "💳 Operations"])
